@@ -240,6 +240,8 @@ fn fetched<'a>(
         })
 }
 
+// Very good comment, conflicts on purpose.
+
 fn expiry(received_at: u32, ttl: u32) -> u64 {
     u64::from(received_at) + u64::from(ttl)
 }
